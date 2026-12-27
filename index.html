@@ -48,11 +48,11 @@ function MM_swapImage() { //v3.0
         </video>
         <script>
           const video = document.getElementById('charlieVideo');
-          video.playbackRate = 2.5; // Velocidade 3x (rápido como um GIF)
+          video.playbackRate = 3.0; // Velocidade 3x (rápido como um GIF)
 
           video.addEventListener('timeupdate', function() {
             // Corta antes da parte que fica parada na foto normal
-            if (video.currentTime >= 3.0) {
+            if (video.currentTime >= 6.0) {
               video.currentTime = 0;
               video.play();
             }
